@@ -1,0 +1,122 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    /*font-family é uma propriedade CSS que define qual fonte será usada  para exibir o texto. Você pode listar várias fontes em ordem 
+    de preferência-o navegado usará a primeira disponível no sistema do usuário.
+    ARIAL:
+    Traz um efeito visual limpo , moderno e profissional e sans-serif é uma fonte specifica  dela.; */
+
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    /*backgrund é uma referência ao fundo do  body; linear-gradient
+    é um metodo usado para criar transições suaves entre cores em sentido linear
+    no exemplo anterior é uma variaçao entre a cor azul e roxo*/
+
+
+    min-height: 100vh;
+    /*min-height é a altura minima de um elemento. por meio dessa regra pedimos que o elemento ocupe pelo menos toda a a
+    autura dp navegador.*/
+    
+    display: flex;
+    /*é um modelo de navegador mais utilizado nos tempos atuais pois organiza de forma que estica o layout e 
+    não possui quebra de linha*/
+
+    justify-content: center;
+    /*alinha os itens no centro*/
+    align-items: center;
+    /*alinha itens no eixo cruzado de forma central*/
+    padding: 20px;
+
+}
+
+/*foi por meio destes css que foi criada aquela parte centralizada no layout onde foi colocada o formulario*/
+
+.container {
+    background: white;
+    padding: 40px;
+    border-radius: 15px;
+    /*trás um resultado muit´interessante pois faz com que nesse caso que utilizamos apenas um valor, ela irá jogar para os outros cantos
+    o mesmo  valor, mas, dá pra especificar um valor para cada um dos lados, sendo:
+    1ºsuperior- esquerdo
+    2ºsuperior-direito
+    3ºinferior-direito
+    4º;inferior-esquerdo
+    no entanto quando são 2 valores:
+    1ºsuperior e inferior - esquerdo
+    2º;superior e inferior - direito 
+    sendo ele quem garante que as bordas fiquem arredondadas*/
+    
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    /*box-shadow é uma propriedade css que adiciona sombra a elementos;
+    1º0= A sobra fica centralizada horizontalmente(sem deslocamento lateral)
+    sendo que ele é o deslocamento horizontal.
+    2º10px= deslocamento vertical(para baixo), a sombra aparece abaixo do elemento;
+    3º30px = raio de desfoque, sombra bastante difusa e suave
+    4ºrgba(red, green, blue,alpha(transparência)) o resultado será a cor preto com 20% de opacidade*/
+    max-width: 500px;
+    width: 100%;
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 10px;
+    font-size: 28px;
+}
+
+.subtitulo {
+    text-align: center;
+    color: #666;
+    margin-bottom: 30px;
+    font-size: 14px;
+}
+
+.form-container {
+    display: flex;
+    flex-direction: column;/*causa um  efeito de coluna com os itens empilhados*/
+    gap: 25px;/*é uma propriedade no css que define o espaçamento entre elementos em layouts de grid e flex-box.*/
+}
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    margin-bottom: 8px;/*é a margem inferior do elemento,criar um espaço fora do elemento na parte de baixo.*/
+    color: #555;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+input {
+    padding: 15px;
+    border: 2px solid #e1e1e1;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: border-color 0.3s ease;/* border-color, significa que quando essa propriedade ocorrer esse efeito deve ser 
+    ativado.
+    É uma propriedade css que será animada 0.3s tempo em que a animação deve levar para completar
+    a animação, já o ease causa um efir=to de animação que começa rápido, acelera no meio e termina devagar. proporcionado uma animação natural e orgânica
+    */
+}
+
+input:focus {
+    outline: none;
+    border-color: #667eea;
+}/*É uma regra css que remove o contorno padrão que aparece quando o input recebe foco*/
+
+button {
+    padding: 18px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+}

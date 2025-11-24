@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Empréstimo</title>
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Sistema de Empréstimo</h1>
+        <p class="subtitulo">Verifique se seu empréstimo será aprovado</p> <!--o subtitulo do texto-->
+        
+        <div class="form-container">
+            <div class="input-group">
+                <label for="salario">Salário Mensal (R$):</label>
+                <input type="number" id="salario" placeholder="Ex: 3000" min="0" step="0.01"><!--step é de qual forma aquele input vai funcionar, se for = 1,
+                serão aceitos números como 1, 2, 3 e como é 0,1, serão aceitos números como 0.01, 0.02, 0.03-->
+            </div>
+            
+            <div class="input-group">
+                <label for="valorEmprestimo">Valor do Empréstimo (R$):</label>
+                <input type="number" id="valorEmprestimo" placeholder="Ex: 5000" min="0" step="0.01">
+            </div>
+            
+            <div class="input-group">
+                <label for="parcelas">Quantidade de Parcelas:</label>
+                <input type="number" id="parcelas" placeholder="Ex: 12" min="1" max="360">
+            </div>
+            
+            <button id="btnCalcular">Verificar Aprovação</button>
+        </div>
+        
+        <div id="resultado" class="resultado escondido"></div>
+        <!--O resultado dessa div foi todo redigido no proprio js-->
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
